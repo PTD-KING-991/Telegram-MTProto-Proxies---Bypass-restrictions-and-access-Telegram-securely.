@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Telegram Proxy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#071322;
+    position:relative;
+}
+
+/* Animated Gradient */
+
+body::before{
+    content:"";
+    position:absolute;
+    width:160%;
+    height:160%;
+    background:
+    radial-gradient(circle,#00d4ff55 0%,transparent 25%),
+    radial-gradient(circle,#0088cc55 0%,transparent 20%),
+    radial-gradient(circle,#8a2be255 0%,transparent 20%);
+    animation:bgMove 18s linear infinite;
+}
+
+@keyframes bgMove{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+/* Floating Circles */
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    backdrop-filter:blur(5px);
+    animation:float 8s ease-in-out infinite;
+}
+
+.circle:nth-child(1){
+    width:120px;
+    height:120px;
+    background:#00d4ff22;
+    top:10%;
+    left:15%;
+}
+
+.circle:nth-child(2){
+    width:180px;
+    height:180px;
+    background:#7b2eff22;
+    bottom:8%;
+    right:10%;
+    animation-delay:2s;
+}
+
+.circle:nth-child(3){
+    width:70px;
+    height:70px;
+    background:#ffffff18;
+    bottom:25%;
+    left:8%;
+    animation-delay:5s;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-35px);
+    }
+}
+
+/* Glass Card */
+
+.card{
+
+    position:relative;
+    width:430px;
+    max-width:90%;
+    padding:45px;
+    border-radius:25px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(22px);
+
+    box-shadow:
+    0 15px 50px rgba(0,0,0,.45),
+    inset 0 0 30px rgba(255,255,255,.05);
+
+    text-align:center;
+    z-index:5;
+}
+
+.logo{
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:linear-gradient(135deg,#00d4ff,#0088cc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    color:white;
+    box-shadow:0 0 30px #00d4ff88;
+}
+
+h1{
+    margin-top:25px;
+    color:white;
+    font-size:32px;
+}
+
+.subtitle{
+    color:#d0d7df;
+    margin-top:12px;
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* Button */
+
+button{
+
+    margin-top:35px;
+
+    width:100%;
+
+    padding:18px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+    background:linear-gradient(135deg,#00d4ff,#0088cc);
+
+    transition:.35s;
+
+    box-shadow:0 0 25px #00d4ff66;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+    box-shadow:
+    0 0 25px #00d4ff,
+    0 0 60px #00d4ff66;
+
+}
+
+button:active{
+    transform:scale(.98);
+}
+
+/* Footer */
+
+.footer{
+    margin-top:25px;
+    color:#b5c3cf;
+    font-size:13px;
+    opacity:.8;
+}
+
+.status{
+    display:inline-block;
+    margin-top:18px;
+    padding:8px 15px;
+    border-radius:30px;
+    background:#00ff6a22;
+    color:#66ff99;
+    font-size:13px;
+    border:1px solid #00ff6a55;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="card">
+
+<div class="logo">
+✈
+</div>
+
+<h1>Telegram Proxy</h1>
+
+<p class="subtitle">
+Secure your connection and enjoy unrestricted access to Telegram through a fast and reliable proxy server.
+</p>
+
+<div class="status">
+● Proxy Ready
+</div>
+
+<button onclick="connectProxy()">
+🚀 Connect Now
+</button>
+
+<div class="footer">
+Powered by Telegram MTProto Proxy
+</div>
+
+</div>
+
+<script>
+
+function connectProxy(){
+
+window.location.href="https://t.me/proxy?server=5.223.87.225&port=110&secret=dd79e344818749bd7ac519130220c25d09";
+
+}
+
+</script>
+
+</body>
+</html>
