@@ -35,9 +35,9 @@ body::before{
     width:160%;
     height:160%;
     background:
-    radial-gradient(circle,#00d4ff55 0%,transparent 25%),
-    radial-gradient(circle,#0088cc55 0%,transparent 20%),
-    radial-gradient(circle,#8a2be255 0%,transparent 20%);
+        radial-gradient(circle,#00d4ff55 0%,transparent 25%),
+        radial-gradient(circle,#0088cc55 0%,transparent 20%),
+        radial-gradient(circle,#8a2be255 0%,transparent 20%);
     animation:bgMove 18s linear infinite;
 }
 
@@ -90,23 +90,17 @@ body::before{
 /* Glass Card */
 
 .card{
-
     position:relative;
     width:430px;
     max-width:90%;
     padding:45px;
     border-radius:25px;
-
     background:rgba(255,255,255,.08);
-
     border:1px solid rgba(255,255,255,.15);
-
     backdrop-filter:blur(22px);
-
     box-shadow:
-    0 15px 50px rgba(0,0,0,.45),
-    inset 0 0 30px rgba(255,255,255,.05);
-
+        0 15px 50px rgba(0,0,0,.45),
+        inset 0 0 30px rgba(255,255,255,.05);
     text-align:center;
     z-index:5;
 }
@@ -138,57 +132,30 @@ h1{
     font-size:15px;
 }
 
-/* Button */
-
 button{
-
     margin-top:35px;
-
     width:100%;
-
     padding:18px;
-
     font-size:18px;
-
     border:none;
-
     border-radius:14px;
-
     cursor:pointer;
-
     color:white;
-
     font-weight:600;
-
     background:linear-gradient(135deg,#00d4ff,#0088cc);
-
     transition:.35s;
-
     box-shadow:0 0 25px #00d4ff66;
-
 }
 
 button:hover{
-
     transform:translateY(-4px) scale(1.03);
-
     box-shadow:
-    0 0 25px #00d4ff,
-    0 0 60px #00d4ff66;
-
+        0 0 25px #00d4ff,
+        0 0 60px #00d4ff66;
 }
 
 button:active{
     transform:scale(.98);
-}
-
-/* Footer */
-
-.footer{
-    margin-top:25px;
-    color:#b5c3cf;
-    font-size:13px;
-    opacity:.8;
 }
 
 .status{
@@ -200,6 +167,30 @@ button:active{
     color:#66ff99;
     font-size:13px;
     border:1px solid #00ff6a55;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:25px;
+    color:#b5c3cf;
+    font-size:13px;
+    opacity:.85;
+}
+
+.aka-link{
+    color:#00d4ff;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.aka-link:hover{
+    color:#ffffff;
+    text-shadow:
+        0 0 8px #00d4ff,
+        0 0 20px #00d4ff,
+        0 0 35px #00d4ff;
 }
 
 </style>
@@ -214,36 +205,40 @@ button:active{
 
 <div class="card">
 
-<div class="logo">
-✈
-</div>
+    <div class="logo">
+        ✈
+    </div>
 
-<h1>Telegram Proxy</h1>
+    <h1>Telegram Proxy</h1>
 
-<p class="subtitle">
-Secure your connection and enjoy unrestricted access to Telegram through a fast and reliable proxy server.
-</p>
+    <p class="subtitle">
+        Secure your connection and enjoy unrestricted access to Telegram through a fast and reliable MTProto proxy server.
+    </p>
 
-<div class="status">
-● Proxy Ready
-</div>
+    <div class="status">
+        ● Proxy Ready
+    </div>
 
-<button onclick="connectProxy()">
-🚀 Connect Now
-</button>
+    <button onclick="connectProxy()">
+        🚀 Connect Now
+    </button>
 
-<div class="footer">
-Powered by Telegram MTProto Proxy
-</div>
+    <div class="footer">
+        Powered by Telegram MTProto Proxy -
+        <a href="https://www.youtube.com/@PTD_KING_ofc"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="aka-link">
+            akaZeux
+        </a>
+    </div>
 
 </div>
 
 <script>
 
-function connectProxy(){
-
-window.location.href="https://t.me/proxy?server=5.223.87.225&port=110&secret=dd79e344818749bd7ac519130220c25d09";
-
+function connectProxy() {
+    window.location.href = "https://t.me/proxy?server=5.223.87.225&port=110&secret=dd79e344818749bd7ac519130220c25d09";
 }
 
 </script>
